@@ -306,7 +306,7 @@ OPENROUTER_API_KEY=...
 ```
 docker compose up --build
 ```
-Или прямо через python
+Или прямо через python (быстрее, так как зависимости были скачены на этапе построения базы знаний)
 ```
  python.exe -m bot.tg.bot
 ```
