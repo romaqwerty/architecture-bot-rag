@@ -1,0 +1,13 @@
+requests
+beautifulsoup4
+lxml
+langchain
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+python-telegram-bot
+langchain
+openai
+sentence-transformers
+faiss-cpu
+python-dotenv
